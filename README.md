@@ -1,59 +1,35 @@
-# Farmacia
+# Sistema de Gestão Farmacêutica (CRUD) 💊
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.3.
+Uma aplicação Single Page Application (SPA) desenvolvida para gerenciar o estoque e o registro de medicamentos. Este projeto foca na construção de interfaces reativas e componentizadas.
 
-## Development server
+## 🚀 Funcionalidades
 
-To start a local development server, run:
+*   **Cadastro:** Inserção de novos medicamentos com validação de dados.
+*   **Listagem Dinâmica:** Visualização do inventário atualizado em tempo real.
+*   **Edição e Atualização:** Alteração de dosagem, composição e preço com preenchimento automático de formulários.
+*   **Exclusão:** Remoção de registros do banco de dados com feedback visual.
 
-```bash
-ng serve
-```
+## 💻 Tecnologias e Ferramentas
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+*   **Angular** (Framework Frontend)
+*   **TypeScript** (Tipagem estática)
+*   **Reactive Forms** (Controle de estado e validação de formulários)
+*   **HTML5 / CSS3** (Estruturação e estilização)
+*   **JSON Server** (Simulação de API REST)
 
-## Code scaffolding
+## 🛠️ Arquitetura e Decisões Técnicas
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Durante o desenvolvimento, algumas decisões foram tomadas para garantir a qualidade do código:
+*   Uso de **Standalone Components** para modernizar a estrutura do Angular.
+*   Implementação do `ChangeDetectorRef` para garantir atualizações síncronas na interface ao realizar requisições assíncronas.
+*   Isolamento das chamadas de API em serviços injetáveis (`Services`), mantendo os componentes focados apenas na visualização (Separation of Concerns).
 
-```bash
-ng generate component component-name
-```
+## 📸 Demonstração
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+*(DICA: Tire um print da sua tela de listagem e da tela de cadastro, salve as imagens na pasta do projeto e arraste-as para cá no GitHub para exibir as fotos da aplicação funcionando)*
 
-```bash
-ng generate --help
-```
+## 👨‍💻 Sobre o Autor
 
-## Building
+Sou um estudante de Análise e Desenvolvimento de Sistemas (ADS) e pesquisador com foco em Qualidade de Software e Testes. Atualmente construindo soluções escaláveis com Angular, Java e bancos de dados relacionais.
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+*   **LinkedIn:** www.linkedin.com/in/yago-santos-silva-aa3233245
