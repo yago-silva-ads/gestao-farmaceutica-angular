@@ -1,0 +1,36 @@
+<div class="content-container">
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nome</th>
+        <th>Composição</th>
+        <th>Dosagem</th>
+        <th>Fabricante</th>
+        <th>Categoria</th>
+        <th>Efeitos Colaterais</th>
+        <th>Preço</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (medicamento of listaMedicamentos; track medicamento) {
+        <tr>
+          <td>{{ medicamento.id }}</td>
+          <td>{{ medicamento.nome }}</td>
+          <td>{{ medicamento.composicao }}</td>
+          <td>{{ medicamento.dosagem }}</td>
+          <td>{{ medicamento.fabricante }}</td>
+          <td>{{ medicamento.categoria }}</td>
+          <td>{{ medicamento.efeitosColaterais }}</td>
+          <td>{{ medicamento.preco }}</td>
+
+          <td>
+              <button *ngIf="medicamento.id" class="btn-editar" [routerLink]="['/alterar', medicamento.id]">Editar</button>
+            <button class="btn-excluir" (click)="excluir(medicamento.id!)">Excluir</button>
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>

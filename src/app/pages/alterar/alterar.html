@@ -1,0 +1,24 @@
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
+  <label>Nome:</label>
+  <input formControlName="nome" type="text" />
+
+  <label>composicao:</label>
+  <input formControlName="composicao" type="text" />
+
+  <label>dosagem:</label>
+  <input formControlName="dosagem" type="text" />
+
+  <label>fabricante:</label>
+  <input formControlName="fabricante" type="text" />
+
+  <label>categoria:</label>
+  <input formControlName="categoria" type="text" />
+
+  <label>efeitosColaterais:</label>
+  <input formControlName="efeitosColaterais" type="text" />
+
+  <label>preco:</label>
+  <input formControlName="preco" type="number" />
+
+  <button type="submit">Salvar</button>
+</form>

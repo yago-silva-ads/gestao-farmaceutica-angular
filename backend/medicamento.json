@@ -1,0 +1,24 @@
+{
+  "medicamentos": [
+    {
+      "id": 1,
+      "nome": "Paracetamol",
+      "composicao": "Paracetamol 750mg",
+      "dosagem": "1 comprimido a cada 8 horas",
+      "fabricante": "Laboratório ABC",
+      "categoria": "Analgésico",
+      "efeitosColaterais": "Tontura, náusea",
+      "preco": 12
+    },
+    {
+      "id": "22",
+      "nome": "Dipirona",
+      "composicao": "Dipirona sódica500 mg",
+      "dosagem": "2",
+      "fabricante": "Hoechst AG",
+      "categoria": "Gotas",
+      "efeitosColaterais": "Febre",
+      "preco": 15
+    }
+  ]
+}

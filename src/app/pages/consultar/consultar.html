@@ -1,0 +1,30 @@
+<div class="consulta-container">
+    <form (ngSubmit)="buscarMedicamento()">
+      <label for="input-id">Informe o ID do Medicamento:</label>
+      <input
+        type="number"
+        id="input-id"
+        name="input-id"
+        [(ngModel)]="idBusca"
+        class="input-id"
+        required
+      />
+      <button type="submit" class="btn-buscar">Buscar</button>
+    </form>
+  
+    <div *ngIf="medicamentoEncontrado" class="medicamento-dados">
+      <h2>Dados do Medicamento</h2>
+      <p><strong>ID:</strong> {{ medicamentoEncontrado.id }}</p>
+      <p><strong>Nome:</strong> {{ medicamentoEncontrado.nome }}</p>
+      <p><strong>Composição:</strong> {{ medicamentoEncontrado.composicao }}</p>
+      <p><strong>Dosagem:</strong> {{ medicamentoEncontrado.dosagem }}</p>
+      <p><strong>Fabricante:</strong> {{ medicamentoEncontrado.fabricante }}</p>
+      <p><strong>Categoria:</strong> {{ medicamentoEncontrado.categoria }}</p>
+      <p><strong>Efeitos Colaterais:</strong> {{ medicamentoEncontrado.efeitosColaterais }}</p>
+      <p><strong>Preço:</strong> {{ medicamentoEncontrado.preco }}</p>
+    </div>
+  
+    <div *ngIf="erroBusca" class="erro-busca">
+      {{ erroBusca }}
+    </div>
+  </div>

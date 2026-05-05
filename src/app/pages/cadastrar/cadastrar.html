@@ -1,0 +1,76 @@
+<form>
+  <label for="input-id">ID</label><br />
+  <input
+    class="input-simples"
+    id="input-id"
+    name="input-id"
+    placeholder="Digite o id"
+    type="text"
+    [(ngModel)]="medicamento.id"
+  />
+  <label for="input-nome">Nome</label><br />
+  <input
+    class="input-simples"
+    id="input-nome"
+    name="input-nome"
+    placeholder="Digite o primeiro nome"
+    type="text"
+    [(ngModel)]="medicamento.nome"
+  />
+  <label for="input-sobrenome">composição</label><br />
+  <input
+    class="input-simples"
+    id="input-composicao"
+    name="input-composicao"
+    placeholder="Composição"
+    type="text"
+    [(ngModel)]="medicamento.composicao"
+  />
+  <label for="input-telefone">dosagem</label><br />
+  <input
+    class="input-simples"
+    id="input-dosagem"
+    name="input-dosagem"
+    placeholder="Dosagem"
+    type="text"
+    [(ngModel)]="medicamento.dosagem"
+  />
+  <label for="input-email">fabricante</label><br />
+  <input
+    class="input-simples"
+    id="input-fabricante"
+    name="input-fabricante"
+    placeholder="Fabricante"
+    type="text"
+    [(ngModel)]="medicamento.fabricante"
+  />
+  <label for="input-email">categoria</label><br />
+  <input
+    class="input-simples"
+    id="input-categoria"
+    name="input-categoria"
+    placeholder="Categoria"
+    type="text"
+    [(ngModel)]="medicamento.categoria"
+  />
+
+  <label for="input-email">efeitos colaterais</label><br />
+  <input
+    class="input-simples"
+    id="input-efeitosColaterais"
+    name="input-efeitosColaterais"
+    placeholder="Efeitos Colaterais"
+    type="text"
+    [(ngModel)]="medicamento.efeitosColaterais"
+  />
+  <label for="input-email">preço</label><br />
+  <input
+    class="input-simples"
+    id="input-preco"
+    name="input-preco"
+    placeholder="Preço"
+    type="text"
+    [(ngModel)]="medicamento.preco"
+  />
+  <button class="input-submeter" (click)="submeter()">Cadastrar</button>
+</form>
