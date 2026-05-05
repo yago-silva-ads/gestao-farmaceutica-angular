@@ -32,4 +32,4 @@ Durante o desenvolvimento, algumas decisões foram tomadas para garantir a quali
 
 Sou um estudante de Análise e Desenvolvimento de Sistemas (ADS) e pesquisador com foco em Qualidade de Software e Testes. Atualmente construindo soluções escaláveis com Angular, Java e bancos de dados relacionais.
 
-*   **LinkedIn:** [Insira seu link aqui]
+*   **LinkedIn:** www.linkedin.com/in/yago-santos-silva-aa3233245
