@@ -26,7 +26,7 @@ Durante o desenvolvimento, algumas decisões foram tomadas para garantir a quali
 
 ## 📸 Demonstração
 
-*(DICA: Tire um print da sua tela de listagem e da tela de cadastro, salve as imagens na pasta do projeto e arraste-as para cá no GitHub para exibir as fotos da aplicação funcionando)*
+
 
 ## 👨‍💻 Sobre o Autor
 
